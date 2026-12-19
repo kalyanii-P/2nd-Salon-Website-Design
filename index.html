@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aurelle Hair & Skin Atelier</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Great+Vibes&family=Josefin+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="logo" href="#top">Aurelle</a>
+  <nav aria-label="Main"><a href="#menu">Services</a><a href="#rituals">Rituals</a><a href="#team">Stylists</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#book">Book</a></nav>
+  <a class="btn" href="#book">Book a visit</a>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div>
+    <h1>Hair, skin and the hour that is only yours.</h1>
+    <p>An appointment-only atelier. One stylist per guest, a private chair, and a consultation before any scissors come out.</p>
+    <div class="row"><a class="btn" href="#book">Reserve your chair</a><span>Tue to Sun, by appointment</span></div>
+  </div>
+  <div class="mirror" aria-hidden="true">
+    <div class="glass" id="glass">
+      <img data-img="honey" class="ph" alt="Glossy layered brunette hair">
+      <small>Move your cursor across the glass</small>
+    </div>
+  </div>
+</div>
+
+<section id="categories">
+  <div class="head"><h2>Four ways to be looked after</h2><p>Choose a category to jump straight to its prices.</p></div>
+  <div class="tiles">
+    <button class="tile" data-k="Hair" aria-label="Hair services">
+      <img data-img="backhair" class="ph" alt="Hair">
+      <span><b>Hair</b>Cuts, styling and bridal</span></button>
+    <button class="tile" data-k="Colour" aria-label="Colour services">
+      <img data-img="foil" class="ph" alt="Colour">
+      <span><b>Colour</b>Balayage, blonde and gloss</span></button>
+    <button class="tile" data-k="Skin" aria-label="Skin services">
+      <img data-img="facial" class="ph" alt="Skin">
+      <span><b>Skin</b>Facials and scalp therapy</span></button>
+    <button class="tile" data-k="Nails" aria-label="Nail services">
+      <img data-img="mocha" class="ph" alt="Nails">
+      <span><b>Nails</b>Manicure and pedicure</span></button>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="head"><h2>The service menu</h2><p>Every price includes a consultation, a wash and a finish. Prices start from the amount shown.</p></div>
+  <div class="tabs" role="tablist" aria-label="Service category"></div>
+  <div class="menu-grid"><ul class="menu" id="list"></ul><div class="menu-art" id="mart" aria-hidden="true"></div></div>
+</section>
+
+<section id="rituals">
+  <div class="head"><h2>Signature rituals</h2><p>Three curated services that bring several treatments into one unhurried visit.</p></div>
+  <div class="rituals">
+    <article class="ritual"><img data-img="scalp" class="rimg" alt="The Restore"><h3>The Restore</h3><div class="t">About 2 hours</div><ul><li>Scalp detox and steam</li><li>Bond-repair treatment</li><li>Precision trim and blow-dry</li></ul><div class="p">₹4,500 <small>from</small></div></article>
+    <article class="ritual"><img data-img="mask" class="rimg" alt="The Glow"><h3>The Glow</h3><div class="t">About 2.5 hours</div><ul><li>Hydra glow facial</li><li>Scalp therapy</li><li>Gloss refresh and finish</li></ul><div class="p">₹6,800 <small>from</small></div></article>
+    <article class="ritual"><img data-img="bridalmakeup" class="rimg" alt="The Bride"><h3>The Bride</h3><div class="t">Two visits</div><ul><li>Trial look and consultation</li><li>Hair and skin prep week before</li><li>Wedding day styling</li></ul><div class="p">₹18,000 <small>from</small></div></article>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="head"><h2>How a visit works</h2><p>No rushing, no surprises. You know the plan and the price before we begin.</p></div>
+  <ol class="steps">
+    <li><b>Consult</b><span>We talk through your hair, skin and lifestyle over tea.</span></li>
+    <li><b>Plan</b><span>Your stylist agrees the look, the time and the cost with you.</span></li>
+    <li><b>Create</b><span>Your service in a private chair, with no one else waiting on you.</span></li>
+    <li><b>Care</b><span>A home-care plan and a free check-in message after two weeks.</span></li>
+  </ol>
+</section>
+
+<section id="team">
+  <div class="head"><h2>Your stylists</h2><p>Each guest is matched with one stylist for every visit, so they learn your hair over time.</p></div>
+  <div class="team">
+    <article><div class="arch"><img data-img="stylistF" class="ph" alt="Meera Kulkarni"></div><h3>Meera Kulkarni</h3><p>Creative director. Precision cuts and long layers.</p></article>
+    <article><div class="arch"><img data-img="stylistM" class="ph" alt="Arjun Deshmukh"></div><h3>Arjun Deshmukh</h3><p>Colour lead. Balayage, gloss and blonde repair.</p></article>
+    <article><div class="arch"><img data-img="therapist" class="ph" alt="Sana Qureshi"></div><h3>Sana Qureshi</h3><p>Skin therapist. Facials and scalp treatments.</p></article>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="head"><h2>Inside the atelier</h2><p>A look at recent work and the space. Tap any image to enlarge it.</p></div>
+  <div class="tabs" id="chips" aria-label="Filter gallery"></div>
+  <div class="masonry" id="mas"></div>
+  <div class="ba-wrap">
+    <h3>Before and after</h3>
+    <p>Drag the slider to see frizzy, damaged hair become smooth and glossy.</p>
+    <div class="ba" id="ba"><img data-img="after" class="ph" alt="After"><div class="b"><img data-img="before" class="ph" alt="Before"></div><span class="l" style="left:14px">Before</span><span class="l" style="right:14px">After</span>
+      <div class="h"></div>
+      <input type="range" min="0" max="100" value="50" aria-label="Compare before and after">
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="head"><h2>Kind words from our guests</h2><p>Reviews from guests who have returned for more than one visit.</p></div>
+  <div class="reviews">
+    <figure class="feature"><div class="stars" aria-label="5 out of 5">★★★★★</div><blockquote>I came in with hair that had been over-bleached for years. Arjun rebuilt it slowly over three visits, and it finally feels like mine again.</blockquote><figcaption>Priya S. &middot; Balayage and repair</figcaption></figure>
+    <div class="quotes">
+      <figure><div class="stars" aria-label="5 out of 5">★★★★★</div><blockquote>The consultation alone was worth it. Meera asked about my morning routine before touching my hair.</blockquote><figcaption>Neha K. &middot; Signature cut</figcaption></figure>
+      <figure><div class="stars" aria-label="5 out of 5">★★★★★</div><blockquote>My wedding hair lasted all day and looked exactly like the trial. The skin prep week made a real difference.</blockquote><figcaption>Aditi R. &middot; The Bride</figcaption></figure>
+      <figure><div class="stars" aria-label="5 out of 5">★★★★★</div><blockquote>Calm, private and on time. The scalp therapy is the best hour of my month.</blockquote><figcaption>Rohan M. &middot; Scalp therapy</figcaption></figure>
+    </div>
+  </div>
+  <div class="score"><span><b>4.9</b>average rating</span><span><b>1,200+</b>guests served</span><span><b>86%</b>rebook within 8 weeks</span></div>
+</section>
+
+<section id="book" class="book">
+  <div>
+    <h2>Request an appointment</h2>
+    <p>Tell us what you have in mind. We reply within one working day to confirm your time.</p>
+    <div class="hours"><div><span>Tuesday to Friday</span><span>10:00 to 20:00</span></div><div><span>Saturday, Sunday</span><span>09:00 to 18:00</span></div><div><span>Monday</span><span>Closed</span></div></div>
+  </div>
+  <div>
+    <form id="form">
+      <label>Full name<input name="n" required autocomplete="name"></label>
+      <label>Phone<input name="p" type="tel" required autocomplete="tel"></label>
+      <div class="two">
+        <label>Service<select id="svc"></select></label>
+        <label>Preferred date<input type="date" id="date" required></label>
+      </div>
+      <button class="btn" type="submit">Send request</button>
+    </form>
+    <div class="done" id="done" role="status"><h3>Request sent</h3><p id="msg"></p></div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="fcols">
+    <div>
+      <a class="logo" href="#top">Aurelle</a>
+      <p>An appointment-only hair and skin atelier. One stylist, one private chair, and all the time you need.</p>
+      <div class="soc"><a href="#" aria-label="Instagram">Instagram</a><a href="#" aria-label="Facebook">Facebook</a><a href="#" aria-label="WhatsApp">WhatsApp</a></div>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#menu">Service menu</a></li>
+        <li><a href="#rituals">Signature rituals</a></li>
+        <li><a href="#team">Our stylists</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Guest reviews</a></li>
+        <li><a href="#book">Book a visit</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Visit us</h4>
+      <ul>
+        <li>12 Garden Lane, Your City</li>
+        <li>Tue to Fri, 10:00 to 20:00</li>
+        <li>Sat and Sun, 09:00 to 18:00</li>
+        <li>Closed on Monday</li>
+        <li><a href="tel:+910000000000">+91 00000 00000</a></li>
+        <li><a href="mailto:hello@aurelle.example">hello@aurelle.example</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="fbar"><span>&copy; 2026 Aurelle Hair &amp; Skin Atelier. All rights reserved.</span><span><a href="#">Privacy</a> &middot; <a href="#">Terms</a></span></div>
+</footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
